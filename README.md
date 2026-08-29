@@ -4,9 +4,6 @@ A Flask-based web application for managing personal expenses. Users can create
 accounts, record expenses, view their expense history, and filter expenses by
 category and date.
 
-## 🎥 Video Demo
-
-[Watch the Demo](https://youtu.be/cn8637Cfev4?si=Vrtj3kVRmiqTbup6)
 
 ## 📸 Screenshots
 
